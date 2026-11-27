@@ -1,0 +1,275 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "hii", "good morning", "good evening"],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi! Welcome to our cosmetics store. How can I help you?"
+      ]
+    },
+    {
+      "tag": "list_products",
+      "patterns": [
+        "what cosmetics do you have",
+        "what products do you have",
+        "show me cosmetics",
+        "show me products",
+        "what cosmetics are available",
+        "list cosmetics",
+        "available cosmetics"
+      ],
+      "responses": [
+        "We have lipstick, moisturizer, sunscreen, eyeliner, facewash, perfume, foundation, blush, serum, nail polish, hair mask, body lotion, shampoo, conditioner, body wash, deodorant, hand cream, face cream, eyeshadow, mascara, lip gloss, eyebrow pencil, makeup remover, face mask, body scrub, foot cream, hair serum, hair gel, hair wax, hairspray."
+      ]
+    },
+    {
+      "tag": "lipstick",
+      "patterns": ["lipstick", "lip stick"],
+      "responses": [
+        "Matte Lipstick is available for ₹399.",
+        "Our Matte Lipstick costs ₹399."
+      ]
+    },
+    {
+      "tag": "moisturizer",
+      "patterns": ["moisturizer", "moisturiser"],
+      "responses": [
+        "Hydrating Moisturizer is available for ₹299.",
+        "Our Hydrating Moisturizer costs ₹299."
+      ]
+    },
+    {
+      "tag": "sunscreen",
+      "patterns": ["sunscreen", "sun screen"],
+      "responses": [
+        "Broad Spectrum Sunscreen is available for ₹499.",
+        "Our Broad Spectrum Sunscreen costs ₹499."
+      ]
+    },
+    {
+      "tag": "eyeliner",
+      "patterns": ["eyeliner", "eye liner"],
+      "responses": [
+        "Liquid Eyeliner is available for ₹199.",
+        "Our Liquid Eyeliner costs ₹199."
+      ]
+    },
+    {
+      "tag": "facewash",
+      "patterns": ["facewash", "face wash"],
+      "responses": [
+        "Gentle Face Wash is available for ₹249.",
+        "Our Gentle Face Wash costs ₹249."
+      ]
+    },
+    {
+      "tag": "perfume",
+      "patterns": ["perfume", "fragrance"],
+      "responses": [
+        "Floral Perfume is available for ₹599.",
+        "Our Floral Perfume costs ₹599."
+      ]
+    },
+    {
+      "tag": "foundation",
+      "patterns": ["foundation"],
+      "responses": [
+        "Liquid Foundation is available for ₹699.",
+        "Our Liquid Foundation costs ₹699."
+      ]
+    },
+    {
+      "tag": "blush",
+      "patterns": ["blush"],
+      "responses": [
+        "Powder Blush is available for ₹349.",
+        "Our Powder Blush costs ₹349."
+      ]
+    },
+    {
+      "tag": "serum",
+      "patterns": ["serum", "vitamin c serum"],
+      "responses": [
+        "Vitamin C Serum is available for ₹799.",
+        "Our Vitamin C Serum costs ₹799."
+      ]
+    },
+    {
+      "tag": "nailpolish",
+      "patterns": ["nail polish", "nailpolish"],
+      "responses": [
+        "Gel Nail Polish is available for ₹299.",
+        "Our Gel Nail Polish costs ₹299."
+      ]
+    },
+    {
+      "tag": "hairmask",
+      "patterns": ["hair mask", "hairmask"],
+      "responses": [
+        "Deep Conditioning Hair Mask is available for ₹499.",
+        "Our Deep Conditioning Hair Mask costs ₹499."
+      ]
+    },
+    {
+      "tag": "bodylotion",
+      "patterns": ["body lotion", "bodylotion"],
+      "responses": [
+        "Moisturizing Body Lotion is available for ₹399.",
+        "Our Moisturizing Body Lotion costs ₹399."
+      ]
+    },
+    {
+      "tag": "shampoo",
+      "patterns": ["shampoo"],
+      "responses": [
+        "Volumizing Shampoo is available for ₹349.",
+        "Our Volumizing Shampoo costs ₹349."
+      ]
+    },
+    {
+      "tag": "conditioner",
+      "patterns": ["conditioner"],
+      "responses": [
+        "Smoothing Conditioner is available for ₹399.",
+        "Our Smoothing Conditioner costs ₹399."
+      ]
+    },
+    {
+      "tag": "bodywash",
+      "patterns": ["body wash", "bodywash"],
+      "responses": [
+        "Refreshing Body Wash is available for ₹299.",
+        "Our Refreshing Body Wash costs ₹299."
+      ]
+    },
+    {
+      "tag": "deodorant",
+      "patterns": ["deodorant", "deo"],
+      "responses": [
+        "Antiperspirant Deodorant is available for ₹249.",
+        "Our Antiperspirant Deodorant costs ₹249."
+      ]
+    },
+    {
+      "tag": "handcream",
+      "patterns": ["hand cream", "handcream"],
+      "responses": [
+        "Nourishing Hand Cream is available for ₹199.",
+        "Our Nourishing Hand Cream costs ₹199."
+      ]
+    },
+    {
+      "tag": "facecream",
+      "patterns": ["face cream", "facecream"],
+      "responses": [
+        "Anti-Aging Face Cream is available for ₹599.",
+        "Our Anti-Aging Face Cream costs ₹599."
+      ]
+    },
+    {
+      "tag": "eyeshadow",
+      "patterns": ["eyeshadow", "eye shadow"],
+      "responses": [
+        "Eyeshadow Palette is available for ₹799.",
+        "Our Eyeshadow Palette costs ₹799."
+      ]
+    },
+    {
+      "tag": "mascara",
+      "patterns": ["mascara"],
+      "responses": [
+        "Volumizing Mascara is available for ₹399.",
+        "Our Volumizing Mascara costs ₹399."
+      ]
+    },
+    {
+      "tag": "lipgloss",
+      "patterns": ["lip gloss", "lipgloss"],
+      "responses": [
+        "Shimmer Lip Gloss is available for ₹299.",
+        "Our Shimmer Lip Gloss costs ₹299."
+      ]
+    },
+    {
+      "tag": "eyebrowpencil",
+      "patterns": ["eyebrow pencil", "eyebrowpencil"],
+      "responses": [
+        "Eyebrow Pencil is available for ₹199.",
+        "Our Eyebrow Pencil costs ₹199."
+      ]
+    },
+    {
+      "tag": "makeupremover",
+      "patterns": ["makeup remover", "makeupremover"],
+      "responses": [
+        "Gentle Makeup Remover is available for ₹249.",
+        "Our Gentle Makeup Remover costs ₹249."
+      ]
+    },
+    {
+      "tag": "facemask",
+      "patterns": ["face mask", "facemask"],
+      "responses": [
+        "Hydrating Face Mask is available for ₹399.",
+        "Our Hydrating Face Mask costs ₹399."
+      ]
+    },
+    {
+      "tag": "bodyscrub",
+      "patterns": ["body scrub", "bodyscrub"],
+      "responses": [
+        "Exfoliating Body Scrub is available for ₹499.",
+        "Our Exfoliating Body Scrub costs ₹499."
+      ]
+    },
+    {
+      "tag": "footcream",
+      "patterns": ["foot cream", "footcream"],
+      "responses": [
+        "Moisturizing Foot Cream is available for ₹299.",
+        "Our Moisturizing Foot Cream costs ₹299."
+      ]
+    },
+    {
+      "tag": "hairserum",
+      "patterns": ["hair serum", "hairserum"],
+      "responses": [
+        "Hair Serum is available for ₹599.",
+        "Our Hair Serum costs ₹599."
+      ]
+    },
+    {
+      "tag": "hairgel",
+      "patterns": ["hair gel", "hairgel"],
+      "responses": [
+        "Styling Hair Gel is available for ₹399.",
+        "Our Styling Hair Gel costs ₹399."
+      ]
+    },
+    {
+      "tag": "hairwax",
+      "patterns": ["hair wax", "hairwax"],
+      "responses": [
+        "Hair Wax is available for ₹499.",
+        "Our Hair Wax costs ₹499."
+      ]
+    },
+    {
+      "tag": "hairspray",
+      "patterns": ["hair spray", "hairspray"],
+      "responses": [
+        "Volumizing Hairspray is available for ₹399.",
+        "Our Volumizing Hairspray costs ₹399."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "exit", "see you"],
+      "responses": [
+        "Thank you for visiting our cosmetics store!",
+        "Goodbye! Have a great day!"
+      ]
+    }
+  ]
+}
